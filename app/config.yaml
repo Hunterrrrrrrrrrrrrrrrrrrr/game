@@ -1,0 +1,47 @@
+screen:
+  width: 1080
+  height: 1920
+
+run:
+  default_mode: analysis
+  allow_live_game_control: false
+
+regions:
+  hand_cards:
+    x1: 0.08
+    y1: 0.78
+    x2: 0.92
+    y2: 0.95
+  elixir_bar:
+    x1: 0.15
+    y1: 0.94
+    x2: 0.85
+    y2: 0.985
+  arena:
+    x1: 0.00
+    y1: 0.05
+    x2: 1.00
+    y2: 0.78
+
+drop_points:
+  left_bridge:
+    x: 0.35
+    y: 0.52
+  right_bridge:
+    x: 0.65
+    y: 0.52
+  back_left:
+    x: 0.25
+    y: 0.70
+  back_right:
+    x: 0.75
+    y: 0.70
+
+vision:
+  card_match_threshold: 0.80
+  low_confidence_threshold: 0.60
+
+logging:
+  save_frames: true
+  save_states: true
+  save_actions: true
